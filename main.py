@@ -1,3 +1,4 @@
+# added print method
 print("===== STUDENT GRADE CALCULATOR =====")
 name = input("Enter student name: ")
 marks = []
